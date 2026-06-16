@@ -1,0 +1,8 @@
+# Component manifest — machine-readable identity (role lives HERE, not in the name).
+name: sciqnt-scaffold
+import: sq_scaffold
+repo: sciqnt/sq-scaffold
+role: connector-generator
+depends_on: [sciqnt-schema, sciqnt-secrets]
+published_from: sciqnt/sciqnt   # virtual-monorepo source of truth (transition)
+license: MIT
